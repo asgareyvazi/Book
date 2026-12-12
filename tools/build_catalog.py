@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "CATALOG.csv"
-EXCLUDED_FILES = {"README.md", "CLEANUP_LOG.csv", "FORMAT-PAIRS.csv", "RENAMING_LOG.csv", "CATALOG.csv"}
+EXCLUDED_FILES = {"README.md", "CLEANUP_LOG.csv", "FORMAT-PAIRS.csv", "RENAMING_LOG.csv", "CONTENT-DUPLICATE-REVIEW.csv", "CATALOG.csv"}
 FORMATS = {
     ".pdf": "PDF",
     ".doc": "Word (legacy .doc)",
