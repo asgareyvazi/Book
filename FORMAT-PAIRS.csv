@@ -1,0 +1,56 @@
+﻿word_file,pdf_file,text_sequence_similarity_pct,word_set_similarity_pct,length_ratio,decision
+"00-Daily instruction DRLG 12.25'' H.S,RR-031.docx","00-Daily instruction DRLG 12.25'' H.S,RR-031.pdf",96.8,98.4,0.946,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+"001- D Instruction (Clean out inside 7 in. LNR), 17-May-2020.docx","001- D Instruction (Clean out inside 7 in. LNR), 17-May-2020.pdf",95.7,97.1,0.930,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+"01-Daily Instruction RR-31 (32'' H.S DRLG), 18-Feb-2020.docx","01-Daily Instruction RR-31 (32'' H.S DRLG), 18-Feb-2020.pdf",96.5,98.5,0.944,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+02- Drilling Instruction 24'' H.S DRLG - RR-031-Rev02.docx,02- Drilling Instruction 24'' H.S DRLG - RR-031-Rev02.pdf,96.5,99.5,0.935,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+1. DRILL OUT 18 5.8” SHOE TRACK.docx,1. DRILL OUT 18 5.8” SHOE TRACK.pdf,97.0,99.4,0.949,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+13-58'' CSG running procedure well#SI-09.docx,13-58'' CSG running procedure well#SI-09.pdf,99.5,96.5,0.990,Retained both — not confirmed identical
+"13.375 in CMT Job Instruction(Draft), RR-031.docx","13.375 in CMT Job Instruction(Draft), RR-031.pdf",95.0,96.8,0.926,Retained both — not confirmed identical
+17.5'' HS Drilling Instruction.docx,17.5'' HS Drilling Instruction.pdf,99.5,97.0,0.992,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+2. 17 Inch H.S DRLG.docx,2. 17 Inch H.S DRLG.pdf,97.3,98.7,0.955,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+20 in cmt job procedure.docx,20 in cmt job procedure.pdf,98.6,95.2,0.994,Retained both — not confirmed identical
+"D Instruction (5-7” Tandem Scraper trip),05-Aug-2018.docx","D Instruction (5-7” Tandem Scraper trip),05-Aug-2018.pdf",94.7,97.2,0.923,Retained both — not confirmed identical
+D Instruction (RIH W2.125''   nozzle on CT & displace the well) 03-Aug-2018.docx,D Instruction (RIH W2.125''   nozzle on CT & displace the well) 03-Aug-2018.pdf,93.3,98.8,0.882,Retained both — not confirmed identical
+D Instruction (RIH W2.125''  nozzle on CT for Clean out) 08-Aug-2018.docx,D Instruction (RIH W2.125''  nozzle on CT for Clean out) 08-Aug-2018.pdf,93.8,98.1,0.891,Retained both — not confirmed identical
+D Instruction (RIH W2.125''  nozzle on CT for Clean out) 10-Aug-2018 -.docx,D Instruction (RIH W2.125''  nozzle on CT for Clean out) 10-Aug-2018 -.pdf,93.9,98.3,0.894,Retained both — not confirmed identical
+D-Instruction (Perf Run#1) 06-Aug-2018.docx,D-Instruction (Perf Run#1) 06-Aug-2018.pdf,96.5,98.9,0.941,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+Daily Instruction (13.625'' Casing running) 15-Jun-2020.docx,Daily Instruction (13.625'' Casing running) 15-Jun-2020.pdf,94.9,97.4,0.961,Retained both — not confirmed identical
+Daily Instruction Well AZR#017 Rig 37 FATH 96 07 24.docx,Daily Instruction Well AZR#017 Rig 37 FATH 96 07 24.pdf,94.7,97.5,0.910,Retained both — not confirmed identical
+Daily Instruction Well AZR#017 Rig 37 FATH 96 07 25.docx,Daily Instruction Well AZR#017 Rig 37 FATH 96 07 25.pdf,90.0,98.1,0.827,Retained both — not confirmed identical
+"Daily instruction; SBT, VDL, CCL, GR LOGGING,RR-031  31-May-2021.docx","Daily instruction; SBT, VDL, CCL, GR LOGGING,RR-031  31-May-2021.pdf",95.4,98.3,0.925,Retained both — not confirmed identical
+"Instruction (Completion, well azr-019), Rev. 02, 21-Aug.-2019.docx","Instruction (Completion, well azr-019), Rev. 02, 21-Aug.-2019.pdf",96.0,97.6,0.931,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+"Instruction (Completion, well azr-019), Rev. 03, 27-Aug.-2019.docx","Instruction (Completion, well azr-019), Rev. 03, 27-Aug.-2019.pdf",96.1,97.6,0.933,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-100Daily Drilling Instruction - (19-May-2021).docx,JR-06-100Daily Drilling Instruction - (19-May-2021).pdf,88.6,93.4,0.990,Retained both — not confirmed identical
+JR-06-102Daily Drilling Instruction - (24-May-2021).docx,JR-06-102Daily Drilling Instruction - (24-May-2021).pdf,99.2,97.2,0.993,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-111Daily Drilling Instruction - (16-Jun-2021).docx,JR-06-111Daily Drilling Instruction - (16-Jun-2021).pdf,99.0,97.3,0.998,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-112Daily Drilling Instruction - (17-Jun-2021).docx,JR-06-112Daily Drilling Instruction - (17-Jun-2021).pdf,97.9,96.5,0.989,Retained both — not confirmed identical
+JR-06-122 Daily Instraction (07.07.2021) .docx,JR-06-122 Daily Instraction (07.07.2021) .pdf,84.8,92.8,0.993,Retained both — not confirmed identical
+JR-06-123 Daily Instraction (09.07.2021) .docx,JR-06-123 Daily Instraction (09.07.2021) .pdf,84.4,92.6,0.993,Retained both — not confirmed identical
+JR-06-124 Daily Instraction (13.07.2021).docx,JR-06-124 Daily Instraction (13.07.2021).pdf,82.7,90.8,0.991,Retained both — not confirmed identical
+JR-06-129 Daily Instruction (25.07.2021).docx,JR-06-129 Daily Instruction (25.07.2021).pdf,95.1,96.3,0.968,Retained both — not confirmed identical
+JR-06-52Logging Operation Emergency Plan  - (25-Feb-2021) .docx,JR-06-52Logging Operation Emergency Plan  - (25-Feb-2021) .pdf,99.9,99.5,0.998,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-88 Daily Drilling Instruction - (20-Apr-2021)  .docx,JR-06-88 Daily Drilling Instruction - (20-Apr-2021)  .pdf,99.0,96.8,0.993,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-91 Daily Drilling Instruction - (25-Apr-2021).docx,JR-06-91 Daily Drilling Instruction - (25-Apr-2021).pdf,98.8,96.7,0.986,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-94Daily Drilling Instruction - (02-May-2021).docx,JR-06-94Daily Drilling Instruction - (02-May-2021).pdf,99.2,97.3,0.993,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-95Daily Drilling Instruction - (05-May-2021).docx,JR-06-95Daily Drilling Instruction - (05-May-2021).pdf,99.2,97.1,0.996,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+JR-06-96Daily Drilling Instruction - (08-May-2021).docx,JR-06-96Daily Drilling Instruction - (08-May-2021).pdf,87.0,93.9,0.994,Retained both — not confirmed identical
+JR-06-97Daily Drilling Instruction - (09-May-2021).docx,JR-06-97Daily Drilling Instruction - (09-May-2021).pdf,86.3,94.1,0.992,Retained both — not confirmed identical
+JR-06-98Daily Drilling Instruction - (11-May-2021) .docx,JR-06-98Daily Drilling Instruction - (11-May-2021) .pdf,87.0,93.6,0.993,Retained both — not confirmed identical
+JR-06-99Daily Drilling Instruction - (12-May-2021).docx,JR-06-99Daily Drilling Instruction - (12-May-2021).pdf,86.8,93.5,0.992,Retained both — not confirmed identical
+RR-031-24in Hole Section 18.625in casing Cementing Program Rev00.docx,RR-031-24in Hole Section 18.625in casing Cementing Program Rev00.pdf,14.2,97.8,0.076,Retained both — not confirmed identical
+SI-09 Next program.docx,SI-09 Next program.pdf,99.4,99.5,0.990,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SI-09 next program13-feb-23.docx,SI-09 next program13-feb-23.pdf,99.6,100.0,0.993,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_005 Daily Drilling Instruction_11-May-2021.docx,SPH-04_005 Daily Drilling Instruction_11-May-2021.pdf,98.9,96.9,0.999,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_006 Daily Drilling Instruction_12-May-2021.docx,SPH-04_006 Daily Drilling Instruction_12-May-2021.pdf,99.4,97.6,0.999,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_009 Daily Drilling Instruction_14-May-2021.docx,SPH-04_009 Daily Drilling Instruction_14-May-2021.pdf,99.1,96.9,0.994,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_011 Daily Drilling Instruction_17-May-2021.docx,SPH-04_011 Daily Drilling Instruction_17-May-2021.pdf,99.2,97.1,0.996,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_012 Daily Drilling Instruction_18-May-2021.docx,SPH-04_012 Daily Drilling Instruction_18-May-2021.pdf,99.3,97.8,0.998,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_013 Daily Drilling Instruction_19-May-2021.docx,SPH-04_013 Daily Drilling Instruction_19-May-2021.pdf,99.3,97.5,0.995,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_014 Daily Drilling Instruction_20-May-2021.docx,SPH-04_014 Daily Drilling Instruction_20-May-2021.pdf,99.2,96.6,0.996,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_016 Daily Drilling Instruction_12-Jun-2021.docx,SPH-04_016 Daily Drilling Instruction_12-Jun-2021.pdf,99.0,97.0,0.998,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_017 Daily Drilling Instruction_19-Jun-2021.docx,SPH-04_017 Daily Drilling Instruction_19-Jun-2021.pdf,99.4,97.5,0.997,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+SPH-04_018 Daily Drilling Instruction_9-Aug-2021.docx,SPH-04_018 Daily Drilling Instruction_9-Aug-2021.pdf,99.4,97.6,0.997,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+Scrap trip instruction.docx,Scrap trip instruction.pdf,96.7,94.8,0.967,Retained both — not confirmed identical
+برنامه آتی چاه شماره 9.docx,برنامه آتی چاه شماره 9.pdf,99.5,98.7,0.994,Restored DOCX pending manual content verification; retained PDF too (similarity screening alone is not proof)
+دستور العمل جدید سیمانکاری.docx,دستور العمل جدید سیمانکاری.pdf,99.0,96.1,0.998,Retained both — not confirmed identical
+دستورالعمل نهایی عملیات سیمانکاری.docx,دستورالعمل نهایی عملیات سیمانکاری.pdf,98.9,92.0,0.991,Retained both — not confirmed identical
